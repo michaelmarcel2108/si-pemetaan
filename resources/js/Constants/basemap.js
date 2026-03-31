@@ -44,3 +44,20 @@ export const ESRI_WORLD_STREET_MAP = L.tileLayer('https://server.arcgisonline.co
 export const GOOGLE_EARTH = L.tileLayer('https://storage.googleapis.com/global-surface-water/tiles2021/transitions/{z}/{x}/{y}.png', {
     attribution: '© <a href="https://www.thunderforest.com/maps/landscape/">Thunderforest</a>',
 });
+
+export const CARTO_DB_POSITRON = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    attribution: ATRIBUTE_NAME + ' | © OpenStreetMap contributors © CARTO',
+    subdomains: 'abcd',
+    maxZoom: 20
+});
+
+export const CARTO_DB_DARK_MATTER = L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+    attribution: ATRIBUTE_NAME + ' | © OpenStreetMap contributors © CARTO',
+    subdomains: 'abcd',
+    maxZoom: 20
+});
+
+export const CYCLOSM = L.tileLayer('https://{s}.tile-cyclosm.openstreetmap.fr/cyclosm/{z}/{x}/{y}.png', {
+    attribution: '© OpenStreetMap contributors, CyclOSM',
+    maxZoom: 20
+});

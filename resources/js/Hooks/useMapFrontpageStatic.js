@@ -16,7 +16,10 @@ import {
     GOOGLE_HYBRID_MAP,
     GOOGLE_STREET_MAP,
     OPEN_STREET_MAP,
-    SATELLITE_MAP
+    SATELLITE_MAP,
+    CARTO_DB_POSITRON,
+    CARTO_DB_DARK_MATTER,
+    CYCLOSM
 } from "@/Constants/basemap";
 
 const useMapFrontpageStatic = () => {
@@ -40,7 +43,10 @@ const useMapFrontpageStatic = () => {
             OpenStreetMap: OPEN_STREET_MAP,
             "Google Street": GOOGLE_STREET_MAP,
             Satellite: SATELLITE_MAP,
-            Hybrid: GOOGLE_HYBRID_MAP
+            Hybrid: GOOGLE_HYBRID_MAP,
+            "Carto Light": CARTO_DB_POSITRON,
+            "Carto Dark": CARTO_DB_DARK_MATTER,
+            "CyclOSM": CYCLOSM
         };
 
         /*
